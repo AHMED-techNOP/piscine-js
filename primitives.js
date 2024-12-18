@@ -1,4 +1,4 @@
-const str = ""
-const num = Number
-const bool = Boolean
+const str = 'gggf'
+const num = number
+const bool = boolean
 const undef = undefined
