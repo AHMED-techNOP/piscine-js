@@ -1,4 +1,4 @@
 const str = ""
-const str1 = 5
-const str2 = true
+const str1 = Number
+const str2 = Boolean
 const str3 = undefined
