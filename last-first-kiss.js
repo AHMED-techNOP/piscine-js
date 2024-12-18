@@ -5,5 +5,5 @@ function last(any) {
     return any[any.length-1]
 }
 function kiss(any) {
-    return [first(any) , last(any)]
+    return [last(any) , first(any)]
 }
