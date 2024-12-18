@@ -11,5 +11,5 @@ const add = function arg1(arg1, arg2) {
 }
 
 const sub = function arg1(arg1, arg2) {
-    return(arg2 - arg1)
+    return(arg1 - arg2)
 }
