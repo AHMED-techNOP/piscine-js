@@ -36,17 +36,9 @@ is.undef = function (undef) {
  }
 
  is.truthy = function (truthy) {
-    if (truthy === true) {
-        return true
-    }else {
-        return false
-    }
+    return !!truthy
  }
  is.falsy = function (falsy) {
-    if (falsy === false) {
-        return true
-    }else {
-        return false
-    }
+    return !!falsy
  }
 
