@@ -39,6 +39,6 @@ is.undef = function (undef) {
     return !!truthy
  }
  is.falsy = function (falsy) {
-    return !!falsy
+    return !falsy
  }
 
