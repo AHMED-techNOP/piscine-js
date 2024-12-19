@@ -4,9 +4,9 @@ is.num = function(num){
     return typeof num === 'number'
 }
 
-is.nan = function (nan) {
+is.nan = function (nn) {
     // return Number.isNaN(nan)
-    return nan != nan
+    return nn !== nn
 }
 
 is.str = function (str) {
@@ -41,4 +41,3 @@ is.undef = function (undef) {
  is.falsy = function (falsy) {
     return !falsy
  }
-
