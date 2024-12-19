@@ -6,7 +6,7 @@ function getAcceleration(object) {
         return object.Δv / object.Δt
     }
     if ("d" in object && "t" in object && object.t != 0 ) {
-        return 2 * object.d / object.t * object.t
+        return (2 * object.d) / (object.t * object.t)
     }
     return "impossible"
 }
