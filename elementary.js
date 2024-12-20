@@ -21,7 +21,6 @@ function multiply(a, b) {
     }
     return -ress
 }
-    console.log(multiply(34, 78) === 2652);
     
 function divide(a, b) {
     if (b == 0) {
@@ -71,11 +70,11 @@ function modulo(a, b) {
     }
     if (a < 0 && b > 0) {
         a = -a
+        c++
     }
 
     if (a > 0 && b < 0) {
         b = -b
-        c++
     }
     let x = a
     let y = 0
@@ -90,3 +89,4 @@ function modulo(a, b) {
     }
     return -a
 }
+console.log(modulo(123, -22))
