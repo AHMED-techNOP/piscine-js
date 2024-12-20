@@ -1,32 +1,32 @@
 function multiply(a, b) {
-    res = 0
-    c = 0
+    let ress = 0
+    let cc = 0
     if (a < 0 && b > 0) {
         a = -a
-        c++
+        cc++
     }
     if (a > 0 && b < 0) {
         b = -b
-        c++
+        cc++
     }
     if (a < 0 && b < 0) {
         a = -a
         b = -b
     }
     for (i =0 ; i< b ; i++) {
-        res += a
+        ress += a
     }
-    if (c == 0) {
-        return res
+    if (cc == 0) {
+        return ress
     }
-    return -res
+    return -ress
 }
     
 function divide(a, b) {
     if (b == 0) {
         return undefined
     }
-    k = 0
+    let k = 0
     if (a < 0 && b < 0) {
         a = -a
         b = -b
@@ -39,8 +39,8 @@ function divide(a, b) {
         b = -b
         k++
     }
-    x = a
-    c = 0
+    let x = a
+    let c = 0
 
     for (i =0 ; i< x ; i++) {
 
@@ -59,7 +59,7 @@ function divide(a, b) {
 }
 
 function modulo(a, b) {
-    c = 0
+    let c = 0
     if (b == 0) {
         return undefined
     }
@@ -76,8 +76,8 @@ function modulo(a, b) {
         b = -b
         c++
     }
-    x = a
-    y = 0
+    let x = a
+    let y = 0
     for (i =0 ; i< x ; i++) {
 
     if (a >= b) {
@@ -89,4 +89,3 @@ function modulo(a, b) {
     }
     return -a
 }
-
