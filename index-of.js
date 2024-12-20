@@ -24,7 +24,7 @@ function lastIndexOf(arr , val , i) {
 }
 
 function includes(arr , val) {
-    for (let j=i ; j <= arr.length-1 ; j++) {
+    for (let j=0 ; j <= arr.length-1 ; j++) {
         if (arr[j] === val) {
             return true
         }
