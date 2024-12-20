@@ -13,14 +13,15 @@ function multiply(a, b) {
         a = -a
         b = -b
     }
-    for (i =0 ; i< b ; i++) {
+    for (let i =0 ; i< b ; i++) {
         ress += a
     }
-    if (cc == 0) {
+    if (cc === 0) {
         return ress
     }
     return -ress
 }
+    console.log(multiply(34, 78) === 2652);
     
 function divide(a, b) {
     if (b == 0) {
@@ -42,7 +43,7 @@ function divide(a, b) {
     let x = a
     let c = 0
 
-    for (i =0 ; i< x ; i++) {
+    for (let i = 0 ; i< x ; i++) {
 
     if (a >= b) {
      a = a - b
@@ -78,7 +79,7 @@ function modulo(a, b) {
     }
     let x = a
     let y = 0
-    for (i =0 ; i< x ; i++) {
+    for (let i = 0 ; i< x ; i++) {
 
     if (a >= b) {
      a = a - b
