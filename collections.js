@@ -28,8 +28,38 @@ function mapToObj(map) {
     return obj
 }
 
+function objToMap(obj) {
+    let map = new Map()
+    for (let key in obj) {
+        map[key] = obj[key]
+        // map.set(key, obj[key])
+    }
+    return map
+}
 
+function objToArr(obj) {
+    // return Object.entries(obj)
+    let arr = []
+    for (let key in obj) {
+        // arr[arr.length] = [key, obj[key]];
+        arr.push([key, obj[key]])
+    }
+    return arr
+}
 
+function arrToObj(arr) {
+    let obj = {}
+    for (let sl of arr) {
+        obj[sl[0]] = sl[1]
+    }
+    return obj
+}
 
-const mySet = "ggggg"
-console.log(strToSet(mySet))
+function strToObj(str) {
+    let obj = {}
+    for (let element in str) {
+        obj[element] = str[element]
+    }
+    return obj
+}
+
