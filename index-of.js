@@ -2,7 +2,7 @@ function indexOf(arr , val , i) {
     if (i == undefined) {
         i = 0
     }
-    for (j=i ; j <= arr.length-1 ; j++) {
+    for (let j=i ; j <= arr.length-1 ; j++) {
         if (arr[j] === val) {
             return j
         }
@@ -14,7 +14,7 @@ function lastIndexOf(arr , val , i) {
     if (i == undefined) {
         i = 0
     }
-    for (j=arr.length-1 ; j > i  ; j--) {
+    for (let j=arr.length-1 ; j > i  ; j--) {
         if (arr[j] === val) {
             return j
         }
@@ -26,7 +26,7 @@ function includes(arr , val , i) {
     if (i == undefined) {
         i = 0
     }
-    for (j=arr.length-1 ; j > i  ; j--) {
+    for (let j=arr.length-1 ; j > i  ; j--) {
         if (arr[j] === val) {
             return true
         }
