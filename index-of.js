@@ -9,7 +9,6 @@ function indexOf(arr , val , i) {
     }
     return -1
 }
-let t = "t"
 function lastIndexOf(arr , val , i) {
     
     if (i == undefined) {
@@ -34,5 +33,3 @@ function includes(arr , val , i) {
     }
     return false
 }
-
-console.log(lastIndexOf([0, 0, t, t], t,3));
