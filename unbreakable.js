@@ -14,6 +14,7 @@ function split(str , param) {
     let p1 = ""
     let p2 = ""
     let l = param.length-1
+    
     for (let i = 0; i < param.length; i++) {
         p1 = param[0]
         p2 = param[param.length-1]
@@ -21,6 +22,10 @@ function split(str , param) {
         let r = []
         let s = ""
         let c = 0
+        if (str.length == 0) {
+            r.push('')
+            return r
+    }
         for (let i = 0; i <= str.length-1; i++) {
              if (str[i] == p1) {
                 r.push(s)
@@ -53,4 +58,4 @@ function split(str , param) {
         }
         return r
 }
-console.log(split('Riad', ''));
+console.log(split('', 'Riad'));
