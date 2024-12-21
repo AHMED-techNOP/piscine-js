@@ -29,6 +29,10 @@ function keepFirst(str) {
 
 function keepLast(str) {
     let s = ""
+    if (str.length < 2) {
+        return str
+    } 
+
     for (let i = str.length-2; i < str.length; i++) {
         s += str[i]
     }
@@ -39,4 +43,3 @@ function keepFirstLast(str) {
     return  keepFirst(str) + keepLast(str)
 }
 
-console.log(keepFirst("a"));
