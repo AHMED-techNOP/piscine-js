@@ -1,6 +1,6 @@
 function slice(str, i, j) {
     if (j == undefined || j> str.length-1) {
-        j = str.length -1 
+        j = str.length
     }
     let s = ""
 
@@ -8,7 +8,7 @@ function slice(str, i, j) {
         i = i + str.length
     } 
     if (j<0) {
-        j = j + str.length-1
+        j = j + str.length
     }
 
      if ( typeof str === "string" ) {
@@ -21,7 +21,7 @@ function slice(str, i, j) {
     let r = []
 
     if ( Array.isArray(str) ) {
-    for (let y = i; y <= j; y++) {
+    for (let y = i; y < j; y++) {
             r.push(str[y])
         }
         return r
