@@ -29,8 +29,11 @@ function split(str , param) {
                 c = 1
                 continue
              }
-            s += str[i]   
-            if (i === str.length-1 && c == 0) {
+            s += str[i]  
+            if (param.length == 0) {
+                r.push(str[i])
+            } 
+            if (i === str.length-1 && c == 0 && param.length != 0) {
                 r.push(s)
             }
         }
@@ -50,3 +53,4 @@ function split(str , param) {
         }
         return r
 }
+console.log(split('Riad', ''));
