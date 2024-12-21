@@ -40,6 +40,9 @@ function keepLast(str) {
 }
 
 function keepFirstLast(str) {
+    if (str.length < 4){
+        return str
+    }
     return  keepFirst(str) + keepLast(str)
 }
 
