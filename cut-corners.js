@@ -97,8 +97,6 @@ function trunc(float) {
     if (float >= 0) { 
     return float - AfC 
     }
-    
-
      if (float < 0 && float > -1) { 
         return -0
         }
