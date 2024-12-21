@@ -1,3 +1,16 @@
+function AfterComma(float) {
+    if (float<0){ 
+        float = -float
+    }
+    while (float >= 1) {
+        let x = 1
+        while (x <= float) {
+            x *= 10
+        }
+        float -= (x/10)
+    }
+    return float
+}
 function round(float) {
     if (float === Infinity) {
         return Infinity
@@ -5,11 +18,25 @@ function round(float) {
     if (float === -Infinity) {
         return -Infinity
     }
-    if (float > 0) { 
-    return parseInt(float + 0.5)
+    let AfC =  AfterComma(float)
+
+    if (float >= 0 && AfC >= 0.5) { 
+    return float - AfC + 1
     }
-    if (float < 0) { 
-        return parseInt(float - 0.5)
+    if (float >= 0 && AfC < 0.5) { 
+        return float - AfC
+        }
+
+     if (float < 0 && float >= -0.5 && AfC <= 0.5) { 
+        return -0
+        }
+
+    if (float < 0 && AfC <= 0.5) { 
+        return float + AfC
+        }
+        
+    if (float < 0 && AfC > 0.5) { 
+        return float + AfC -1
         }
 }
 
@@ -20,16 +47,26 @@ function ceil(float) {
     if (float === -Infinity) {
         return -Infinity
     }
-    if (float === parseInt(float)) {
-        return float
+    if (float === 0) {
+        return 0
     }
-    if (float > 0 && float > parseInt(float)) {
-        return parseInt(float) + 1 
+    
+    let AfC =  AfterComma(float)
+
+    if (float > 0 ) { 
+    return float - AfC +1
     }
-    if (float < 0 && float < parseInt(float)) {
-        return parseInt(float)
-    }
+    
+
+     if (float < 0 && float > -1) { 
+        return -0
+        }
+
+    if (float < 0) { 
+        return float + AfC
+        }      
 }
+
 function floor(float) {
     if (float === Infinity) {
         return Infinity
@@ -37,17 +74,17 @@ function floor(float) {
     if (float === -Infinity) {
         return -Infinity
     }
-    if ((float) === parseInt(float)) {
-        return float
+    if (float === 0) {
+        return 0
     }
-    if (float > 0 && float > parseInt(float)) {
-        return parseInt(float) 
+    let AfC =  AfterComma(float)
+    if (float > 0) { 
+    return float - AfC
     }
-    if (float < 0 && float < parseInt(float)) {
-        return parseInt(float) -1 
-    }
+    if (float < 0) { 
+        return float + AfC-1
+        }
 }
-
 function trunc(float) {
     if (float === Infinity) {
         return Infinity
@@ -55,19 +92,18 @@ function trunc(float) {
     if (float === -Infinity) {
         return -Infinity
     }
-    if (parseInt(float) === 0) {
-        return -parseInt(float)
-    }
-    if ((float) === parseInt(float)) {
-        return float
-    }
-    if (float > 0 && float > parseInt(float)) {
-        return parseInt(float) 
-    }
-    if (float < 0 && float < parseInt(float)) {
-        
-        return parseInt(float)
-    }
-}
+    let AfC =  AfterComma(float)
 
-console.log(trunc(-0.123));
+    if (float >= 0) { 
+    return float - AfC 
+    }
+    
+
+     if (float < 0 && float > -1) { 
+        return -0
+        }
+
+    if (float < 0) { 
+        return float + AfC
+        }
+}
