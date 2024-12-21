@@ -12,7 +12,7 @@ function slice(str, i, j) {
     }
 
      if ( typeof str === "string" ) {
-    for (let x = i; x <= j; x++) {
+    for (let x = i; x < j; x++) {
             s += str[x]
         }
          return s
