@@ -21,7 +21,7 @@ function cutFirstLast(str) {
 }
 function keepFirst(str) {
     let s = ""
-    for (let i = 0; i < 2; i++) {
+    for (let i = 0; i< str.length && i < 2; i++) {
         s += str[i]
     }
     return s
@@ -39,3 +39,4 @@ function keepFirstLast(str) {
     return  keepFirst(str) + keepLast(str)
 }
 
+console.log(keepFirst("a"));
