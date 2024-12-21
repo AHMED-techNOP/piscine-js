@@ -105,3 +105,5 @@ function trunc(float) {
         return float + AfC
         }
 }
+const nums = [3.7, -3.7, 3.1, -3.1]
+console.log(nums.map(round))
