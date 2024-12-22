@@ -13,6 +13,11 @@ function get(src, path) {
             v = s
         }
     }
+
+    if (k === 0) {
+        return src[v]
+    }
+
     return src[k][v]
 }
 
