@@ -10,11 +10,11 @@ function pyramid(str, nbr) {
         for (let j = 1; j <= i; j++) {
             s += str
         }
-        if (i != nbr-1) {
+        if (i !== nbr-1) {
         s += "\n"
         }
     } 
     return s
 }
 
-// console.log(pyramid('a', 5));
+console.log(pyramid('{}', 12));
