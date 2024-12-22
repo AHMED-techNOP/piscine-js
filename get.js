@@ -14,7 +14,7 @@ function get(src, path) {
         }
     }
 
-    if (k === 0) {
+    if (k === "") {
         return src[v]
     }
 
