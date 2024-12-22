@@ -1,30 +1,36 @@
 function get(src, path) {
-    let s = ""
+
+    let p = path.split('.')
     let k = ""
     let v = ""
-    for (let i = 0; i < path.length; i++) {
-        if (path[i] === ".") {
-            k = s
-            s = ""
-            continue
-        }
-        s += path[i]
-        if (i === path.length-1) {
-            v = s
-        }
+    let i = 0
+    if (p.length == 2) {
+        k = p[0]
+        v = p[1]
     }
+    if (p.length == 3) {
+        k = p[0]
+        i = p[1]
+        v = p[2]
+    }
+    
 
     if (k === "") {
         return src[v]
     }
+
+
     if (src[k] === undefined) {
         return undefined
     }
 
-    return src[k][v]
+    return src[k][i][v]
+
+
 }
 
-// const src = { nested: { key: 'peekaboo' } }
-// const path = 'nested.key'
-// // console.log(src['nested']['key']);
-// console.log(get(src, path))
+// const src = { a: [{ b: 't' }] }
+// const path = 'a.0.b'
+
+// console.log(src['a'][0]['b']);
+// // console.log(get(src, path))
