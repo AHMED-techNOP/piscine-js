@@ -1,7 +1,7 @@
 function pyramid(str, nbr) {
     let s = ""
     for (let i = 0; i < nbr; i++) {
-        for (let k = 0; k < nbr-i; k++) {
+        for (let k = 0; k < nbr-i-1; k++) {
             s += " "
         }
         for (let j = 0; j <= i; j++) {
@@ -16,3 +16,5 @@ function pyramid(str, nbr) {
     } 
     return s
 }
+
+// console.log(pyramid('a', 5));
