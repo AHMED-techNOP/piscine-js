@@ -17,6 +17,9 @@ function get(src, path) {
     if (k === "") {
         return src[v]
     }
+    if (src[k] === undefined) {
+        return undefined
+    }
 
     return src[k][v]
 }
