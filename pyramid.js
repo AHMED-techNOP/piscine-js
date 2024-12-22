@@ -17,4 +17,4 @@ function pyramid(str, nbr) {
     return s
 }
 
-// console.log(pyramid('{}', 12));
+// console.log(pyramid('****', 12));
