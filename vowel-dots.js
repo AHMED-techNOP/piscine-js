@@ -1,12 +1,13 @@
 function vowelDots(str) {
-    let vowels = /a/
-    let s = ""
-    for (let i = 0; i < str.length; i++) {
-        s += str[i]
-        if (str[i]== "a"|| str[i]== "e"|| str[i]== "i"|| str[i]== "o"||str[i]== "u") {
-            s += "."
-        }
+   let s = ""
+   let vowels = /[aeiouAEIOU]/
+   for (let I = 0; I < str.length; I++) {
+    s += str[I]
+    if (vowels.test(str[I])){
+        s += "."
     }
-    return s
+   }
+   return s
 }
+
 // console.log(vowelDots("ksdjghb kuesdygby ekdue eyg eig"));
