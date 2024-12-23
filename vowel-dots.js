@@ -1,4 +1,5 @@
 function vowelDots(str) {
+    let vowels = /a/
     let s = ""
     for (let i = 0; i < str.length; i++) {
         s += str[i]
