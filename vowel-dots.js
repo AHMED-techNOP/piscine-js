@@ -9,6 +9,7 @@ function vowelDots(str) {
     }
    }
    return s
+//    return str.replace(vowels, (match) => match + '.');
 }
 
 // console.log(vowelDots("ksdjghb kuesdygby ekdue eyg eig"));
