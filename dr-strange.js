@@ -13,6 +13,6 @@ function addWeek(date) {
 
 function timeTravel(obj) {
     let year = obj.date
-    res = new Date(year.getFullYear(),year.getMonth(),year.getDate(),obj.hour,obj.minute,obj.second)    
+    let res = new Date(year.getFullYear(),year.getMonth(),year.getDate(),obj.hour,obj.minute,obj.second)    
     return res
 }
