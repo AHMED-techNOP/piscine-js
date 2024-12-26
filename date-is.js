@@ -1,13 +1,35 @@
-function isValid(d) {
-  if ( d === '' || isNaN(d)) {
+function isValid(date) {
+  
+  if (isNaN(date) || date === '') {
     return false
   }
   return true
-  // return (!isNaN(d) || d === '' || typeof d !== 'string')
 }
-// let x = new Date(1488370835081)
-// console.log(isValid(new Date('')));
-// const result = toDate(new Date(2014, 1, 11, 11, 30, 30))
+function isAfter(d1,d2) {
+//   if (!isValid(d1) || !isValid(d2)){
+// return false
+//   }
+  if (d1 > d2 ) {
+    return true
+  }
+  return false
+}
+function isBefore(d1,d2) {
+  if (d1 < d2 ) {
+    return true
+  }
+  return false
+}
+function isFuture(d) {
+  if (isValid(d) && d > Date.now()){
+    return true
+  }
+  return false
+}
 
-
-// console.log(isValid(new Date()));
+function isPast(d) {
+  if (isValid(d) && d < Date.now()){
+    return true
+  }
+  return false
+}
