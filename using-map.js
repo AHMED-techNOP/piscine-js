@@ -7,7 +7,9 @@ function upperCasingStates(arr) {
     return arr = arr.map(el =>
         el.split(" ").map(ell => ell[0].toUpperCase() + ell.slice(1)).join(' '))
 }
-
+function upper(str) {
+     return str = str.split(" ").map(ell => ell[0].toUpperCase() + ell.slice(1)).join(' ')
+}
 
 function fahrenheitToCelsius(arr) {
     let narr = arr.map(function (el) {
@@ -36,7 +38,7 @@ function trimTemp(obj) {
 }
 
 function tempForecasts(arr) {
-    let narr = arr.map(el => gg(el.temperature) + " in " + el.city + ", " + el.state)
+    let narr = arr.map(el => gg(el.temperature) + " in " + el.city + ", " + upper(el.state))
     return narr
 }
 
