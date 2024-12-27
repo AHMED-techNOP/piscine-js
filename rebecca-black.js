@@ -18,6 +18,10 @@ function isLeapYear(date) {
     }
     return false
 }
+function isLeapYearr(year) {
+    return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
+}
+
 
 function isLastDayOfMonth(date) {
     if (([1, 3, 5, 7, 8, 10, 12].includes(date.getMonth() + 1) && date.getDate() === 31)) {
@@ -26,7 +30,10 @@ function isLastDayOfMonth(date) {
     if (([4, 6, 9, 11].includes(date.getMonth() + 1) && date.getDate() === 30)) {
         return true
     }
-    if (date.getMonth() + 1 === 2 && (date.getDate() === 28 || date.getDate() === 29)) {
+    if ( date.getMonth() + 1 === 2 && isLeapYearr(date.getFullYear()) && date.getDate() === 29 ) {
+        return true
+    }
+    if ( date.getMonth() + 1 === 2 && !isLeapYearr(date.getFullYear()) && date.getDate() === 28 ) {
         return true
     }
     return false
@@ -34,4 +41,4 @@ function isLastDayOfMonth(date) {
 
 
 // x = new Date('1993-06-01')
-// console.log(isLeapYear(new Date('2216-02-01')))
+// console.log(isLastDayOfMonth(new Date('1980-02-29')))
