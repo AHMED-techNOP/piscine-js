@@ -30,7 +30,7 @@ function flat(arr, nb) {
 
 
 
-// // const arr2 = [0, 1, [2, [3, [4, 5]]]];
+const arr2 = [0, 1, [2, [3, [4, 5]]]];
 
-// // console.log(arr2.flat());
-// console.log(flat([1]));
+console.log(arr2.flat(-3));
+console.log(flat(arr2,-3));
