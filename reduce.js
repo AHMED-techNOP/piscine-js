@@ -17,7 +17,7 @@ function reduce(arr, func) {
         throw new Error("error")
     }
     let ac = arr[0]
-    for (let i = 0; i < arr.length; i++) {
+    for (let i = 1; i < arr.length; i++) {
         ac = func(ac , arr[i])
     }
     return ac
@@ -27,8 +27,8 @@ function reduceRight(arr, func) {
     if (arr.length< 1){
         throw new Error("error")
     }
-    let ac = arr[0]
-    for (let i = arr.length-1; i >= 0 ; i--) {
+    let ac = arr[arr.length - 1]
+    for (let i = arr.length-2; i >= 0 ; i--) {
         ac = func(ac , arr[i])
     }
     return ac
