@@ -2,10 +2,10 @@ function longWords(arr) {
     return arr.every(ell => ell.length >= 5 )
 }
 
-function longWords(arr) {
+function oneLongWord(arr) {
     return arr.some(ell => ell.length >= 10 )
 }
 
-function longWords(arr) {
+function noLongWords(arr) {
     return !arr.some(ell => ell.length >= 7 )
 }
