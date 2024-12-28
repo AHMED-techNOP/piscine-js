@@ -1,5 +1,5 @@
 function filterShortStateName(arr) {
-    return arr.filter(el => el < 7)
+    return arr.filter(el => el.length < 7)
 }
 
 
@@ -41,4 +41,17 @@ function multiFilter(arr) {
 }
 
 
-// console.log(multiFilter(data));
+console.log(filterShortStateName([
+    'Alaska',
+    'Hawaii',
+    'Idaho',
+    'Iowa',
+    'Kansas',
+    'Maine',
+    'Nevada',
+    'Ohio',
+    'Oregon',
+    'Texas',
+    'Utah',
+  ])
+);
