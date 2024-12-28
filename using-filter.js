@@ -32,7 +32,7 @@ function filter1DistinctVowel(arr) {
 
 function multiFilter(arr) {
     return arr.filter(el => {
-        if (el.capital.length >= 8 && /^[^aeiou]/i.test(el.name) &&  /[aeiou]/i.test(el.name) && el.region !== "South") {
+        if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name) &&  /[aeiou]/i.test(el.name) && el.region !== "South") {
             return true; 
         }
         return false; 
