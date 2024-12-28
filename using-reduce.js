@@ -17,11 +17,11 @@ function sumOrMul(arr,ini) {
     }, ini)
 }
 
-function funcExec(arr) {
+function funcExec(arr, ini) {
     if (ini === undefined){
         ini = 0
     }
-    return arr = arr.reduce((sum , num) => num(sum) , 0)
+    return arr = arr.reduce((sum , num) => num(sum) , ini)
 }
 
 
