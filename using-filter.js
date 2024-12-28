@@ -31,36 +31,12 @@ function filter1DistinctVowel(arr) {
 
 
 function multiFilter(arr) {
-    return arr.filter(el => {
-        if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name[0]) &&  /[aeiou]/i.test(el.name) && el.region !== "South") {
-            return true; 
+    let narr = arr.filter(el => {
+        if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name[0]) &&  /[aeiou]+/i.test(el.tag) && el.region !== "South") {
+            return el 
         }
-        return false; 
     });
+    return narr 
 }
 
 
-console.log(multiFilter([
-    { tag: 'CA', name: 'California', capital: 'Sacramento', region: 'West' },
-    { tag: 'HI', name: 'Hawaii', capital: 'Honolulu', region: 'West' },
-    {
-      tag: 'MO',
-      name: 'Missouri',
-      capital: 'Jefferson City',
-      region: 'Midwest',
-    },
-    {
-      tag: 'PA',
-      name: 'Pennsylvania',
-      capital: 'Harrisburg',
-      region: 'Northeast',
-    },
-    {
-      tag: 'RI',
-      name: 'Rhode Island',
-      capital: 'Providence',
-      region: 'Northeast',
-    },
-  ])
-
-);
