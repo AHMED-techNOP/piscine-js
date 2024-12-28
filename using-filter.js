@@ -25,7 +25,6 @@ function filter1DistinctVowel(arr) {
          if ((/[eiou]/i.test(el) && /[a]/i.test(el)) || (/[aiou]/i.test(el) && /[e]/i.test(el)) || (/[aeou]/i.test(el) && /[i]/i.test(el)) || (/[aeiu]/i.test(el) && /[o]/i.test(el)) || (/[aeio]/i.test(el) && /[u]/i.test(el))  ) {
                 c++
             }
-        console.log(c);
         return c == 0
     })
 }
@@ -41,17 +40,17 @@ function multiFilter(arr) {
 }
 
 
-console.log(filterShortStateName([
-    'Alaska',
-    'Hawaii',
-    'Idaho',
-    'Iowa',
-    'Kansas',
-    'Maine',
-    'Nevada',
-    'Ohio',
-    'Oregon',
-    'Texas',
-    'Utah',
-  ])
-);
+// console.log(filterShortStateName([
+//     'Alaska',
+//     'Hawaii',
+//     'Idaho',
+//     'Iowa',
+//     'Kansas',
+//     'Maine',
+//     'Nevada',
+//     'Ohio',
+//     'Oregon',
+//     'Texas',
+//     'Utah',
+//   ])
+// );
