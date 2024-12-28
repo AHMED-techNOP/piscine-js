@@ -32,7 +32,7 @@ function filter1DistinctVowel(arr) {
 
 function multiFilter(arr) {
     return arr.filter(el => {
-        if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name) &&  /[aeiou]/i.test(el.name) && el.region !== "South") {
+        if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name[0]) &&  /[aeiou]/i.test(el.name) && el.region !== "South") {
             return true; 
         }
         return false; 
@@ -40,17 +40,27 @@ function multiFilter(arr) {
 }
 
 
-// console.log(filterShortStateName([
-//     'Alaska',
-//     'Hawaii',
-//     'Idaho',
-//     'Iowa',
-//     'Kansas',
-//     'Maine',
-//     'Nevada',
-//     'Ohio',
-//     'Oregon',
-//     'Texas',
-//     'Utah',
-//   ])
-// );
+console.log(multiFilter([
+    { tag: 'CA', name: 'California', capital: 'Sacramento', region: 'West' },
+    { tag: 'HI', name: 'Hawaii', capital: 'Honolulu', region: 'West' },
+    {
+      tag: 'MO',
+      name: 'Missouri',
+      capital: 'Jefferson City',
+      region: 'Midwest',
+    },
+    {
+      tag: 'PA',
+      name: 'Pennsylvania',
+      capital: 'Harrisburg',
+      region: 'Northeast',
+    },
+    {
+      tag: 'RI',
+      name: 'Rhode Island',
+      capital: 'Providence',
+      region: 'Northeast',
+    },
+  ])
+
+);
