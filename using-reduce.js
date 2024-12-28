@@ -1,5 +1,8 @@
-function adder(arr) {
-    return arr = arr.reduce((sum , num) => sum + num , 0)
+function adder(arr,ini) {
+    if (ini === undefined){
+        ini = 0
+    }
+    return arr = arr.reduce((sum , num) => sum + num , ini)
 }
 function sumOrMul(arr,ini) {
     if (ini === undefined){
