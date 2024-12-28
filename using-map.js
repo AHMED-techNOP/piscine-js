@@ -22,12 +22,9 @@ function fahrenheitToCelsius(arr) {
 
     return narr;
 }
-
-
 function gg(str) {
     return Math.floor((parseFloat(str) - 32) / 1.8) + "°Celsius"
 }
-
 
 function trimTemp(obj) {
     let nobj = obj.map(function (el) {
