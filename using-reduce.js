@@ -1,0 +1,27 @@
+function adder(arr) {
+    return arr = arr.reduce((sum , num) => sum + num , 0)
+}
+function sumOrMul(arr,ini) {
+    if (ini === undefined){
+        ini = 0
+    }
+    return arr = arr.reduce((sum , num) => {
+        if (num % 2 === 0) {
+           return sum * num
+        } else {
+            return sum + num
+        }   
+    }, ini)
+}
+
+function funcExec(arr) {
+    if (ini === undefined){
+        ini = 0
+    }
+    return arr = arr.reduce((sum , num) => num(sum) , 0)
+}
+
+
+//  let x = [5,2,3,2]
+//  console.log(sumOrMul(x));
+ 

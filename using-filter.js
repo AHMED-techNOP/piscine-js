@@ -29,7 +29,6 @@ function filter1DistinctVowel(arr) {
     })
 }
 
-
 function multiFilter(arr) {
     let narr = arr.filter(el => {
         if (el.capital.length >= 8 && /[^aeiou]/i.test(el.name[0]) &&  /[aeiou]+/i.test(el.tag) && el.region !== "South") {
