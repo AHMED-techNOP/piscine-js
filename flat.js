@@ -1,5 +1,5 @@
 function flat(arr, nb) {
-    if (nb === undefined ) {
+    if (nb === undefined) {
         nb = 1
     }
     let r = []
@@ -10,7 +10,7 @@ function flat(arr, nb) {
             if (Array.isArray(arr[i])) {
                 for (const x of arr[i]) {
                     r.push(x)
-                } 
+                }
                 stop = 1
                 continue
             }
