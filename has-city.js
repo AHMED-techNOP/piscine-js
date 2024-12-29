@@ -7,3 +7,6 @@ function hasCity(country, arr) {
         }
     }
 }
+function name(params) {
+    
+}
