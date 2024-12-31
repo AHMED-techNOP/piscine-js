@@ -1,19 +1,17 @@
 // Build function: creates and displays bricks
 function build(amount) {
-  let brickCount = 0;
+  let brickCount = 1;
   const interval = setInterval(() => {
     if (brickCount >= amount) {
       clearInterval(interval);
-      return;
     }
     const brick = document.createElement('div');
-    brick.id = `brick-${brickCount + 1}`;
-    if ((brickCount + 1) % 3 === 2) brick.dataset.foundation = 'true';
+    brick.id = `brick-${brickCount}`;
+    if ((brickCount) % 3 === 2) brick.dataset.foundation = 'true';
     document.body.appendChild(brick);
     brickCount++;
   }, 100);
 }
-
 // Repair function: repairs bricks by ID
 function repair(...ids) {
   for (let id of ids) {
@@ -27,16 +25,11 @@ function repair(...ids) {
     }
   }
 }
-
-
-
 //removes the last brick
 function destroy() {
-  const bricks = document.querySelectorAll('div[id^="brick-"]');
+  const bricks = document.querySelectorAll('div');
   if (bricks.length > 0) {
     bricks[bricks.length - 1].remove();
   }
 }
-
-
 export { build, repair, destroy };
