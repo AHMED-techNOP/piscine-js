@@ -1,7 +1,6 @@
 import { styles } from './DOM/pimp-my-style.data.js';
 
 let index = 0; 
-let adding = true; 
 export function pimp() {
   const button = document.querySelector('button');
 
