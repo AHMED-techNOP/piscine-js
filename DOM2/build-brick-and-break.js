@@ -15,23 +15,22 @@ function build(amount) {
 }
 
 // Repair function: repairs bricks by ID
-function repair(ids) {
-  for (let i = 0; i < ids.length; i++) {
-    const id = ids[i]; // Access each brick ID
-    const brick = document.getElementById(id); // Retrieve the brick element by ID
-    if (brick) { // Check if the brick exists
-      // Check if the brick is in the middle column using the "foundation" attribute
+function repair(...ids) {
+  for (let id of ids) {
+    const brick = document.getElementById(id);
+    if (brick) { // if exists
       if (brick.dataset.foundation === 'true') {
-        brick.dataset.repaired = 'in progress'; // Set to "in progress" for middle column
+        brick.dataset.repaired = 'in progress'; 
       } else {
-        brick.dataset.repaired = 'true'; // Set to "true" for other columns
+        brick.dataset.repaired = 'true';
       }
     }
   }
 }
 
 
-// Destroy function: removes the last brick
+
+//removes the last brick
 function destroy() {
   const bricks = document.querySelectorAll('div[id^="brick-"]');
   if (bricks.length > 0) {
