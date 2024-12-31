@@ -1,4 +1,4 @@
-import { styles } from './DOM/pimp-my-style.data.js';
+import { styles } from './dom/pimp-my-style.data.js';
 
 let index = 0; 
 export function pimp() {
