@@ -7,4 +7,3 @@ function invert(obj) {
     }
     return Nobj 
 }
-
