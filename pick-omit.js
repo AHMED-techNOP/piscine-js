@@ -4,7 +4,7 @@ function pick(obj , str) {
         str = [str]
     }
     for (let key in obj) {
-        if (str.includes(key)) {
+        if (str.includes(key) && Object.hasOwn(obj,key)) {
             nobj[key] = (obj[key])
         }
     }
@@ -17,7 +17,7 @@ function omit(obj , str) {
         str = [str]
     }
     for (let key in obj) {
-        if (!str.includes(key)) {
+        if (!str.includes(key) && Object.hasOwn(obj,key)) {
             nobj[key] = (obj[key])
         }
     }
