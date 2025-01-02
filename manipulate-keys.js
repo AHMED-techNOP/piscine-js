@@ -18,10 +18,10 @@ function mapKeys(obj, func) {
 function reduceKeys(obj, func, acc) {
     for (let key in obj) {
         if (acc === undefined) {
-            acc = [key]
+            acc = key
         } else {
             acc = func(acc,key)
         }
     }
-    return acc.join("")
+    return acc
 }
