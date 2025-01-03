@@ -32,7 +32,7 @@ function totalCalories(obj) {
     return parseFloat(reduceEntries(obj, (acc ,[key,value]) => acc + (value * nutritionDB[key].calories) /100,0).toFixed(1))
 }
 function lowCarbs(obj) {
-    return filterEntries(obj, ([key,value]) =>  parseFloat((value * nutritionDB[key].carbs).toFixed(3) /100) < 50 )
+    return filterEntries(obj, ([key,value]) =>  parseFloat((value * nutritionDB[key].carbs)/100).toFixed(3) < 50 )
 }
 
 function cartTotal(obj) {
