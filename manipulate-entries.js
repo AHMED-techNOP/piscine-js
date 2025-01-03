@@ -29,10 +29,10 @@ function reduceEntries(obj, func, acc) {
 
 function totalCalories(obj) {
 
-    return reduceEntries(obj, (acc ,[key,value]) => acc + (value * nutritionDB[key].calories) /100,0)
+    return reduceEntries(obj, (acc ,[key,value]) => acc + (value * nutritionDB[key].calories) /100,0).toFixed(1)
 }
 function lowCarbs(obj) {
-    return filterEntries(obj, ([key,value]) =>  (value * nutritionDB[key].carbs) /100 < 50 )
+    return filterEntries(obj, ([key,value]) =>  (value * nutritionDB[key].carbs) /100 < 50 ).toFixed(1)
 }
 
 function cartTotal(obj) {
@@ -64,4 +64,6 @@ function cartTotal(obj) {
 // console.log(lowCarbs(groceriesCart))
 // console.log('Total cart nutritional facts:')
 // console.log(cartTotal(groceriesCart))
-// console.log(filterEntries(groceriesCart, ([, v]) => v < 300));
+// // console.log(filterEntries(groceriesCart, ([, v]) => v < 300));
+// let x =  -1921.3999999999999
+// console.log(Math.ceil(x));
