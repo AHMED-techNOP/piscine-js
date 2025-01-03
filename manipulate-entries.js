@@ -32,14 +32,14 @@ function totalCalories(obj) {
     return parseFloat(reduceEntries(obj, (acc ,[key,value]) => acc + (value * nutritionDB[key].calories) /100,0).toFixed(1))
 }
 function lowCarbs(obj) {
-    return filterEntries(obj, ([key,value]) =>  parseFloat((value * nutritionDB[key].carbs)/100).toFixed(3) < 50 )
+    return filterEntries(obj, ([key,value]) => (value * nutritionDB[key].carbs)/100 < 50 )
 }
 
 function cartTotal(obj) {
     return mapEntries(obj, ([key,value]) => {
         let NNobj = {}
         for (let keyy in nutritionDB[key]) {
-            NNobj[keyy] =  (value * nutritionDB[key][keyy])/100 
+            NNobj[keyy] =  parseFloat((value * nutritionDB[key][keyy])/100).toFixed(3)
         }
         return [key , NNobj]
     }) 
