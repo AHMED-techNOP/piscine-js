@@ -32,7 +32,7 @@ function totalCalories(obj) {
     return reduceEntries(obj, (acc ,[key,value]) => acc + (value * nutritionDB[key].calories) /100,0).toFixed(1)
 }
 function lowCarbs(obj) {
-    return filterEntries(obj, ([key,value]) =>  (value * nutritionDB[key].carbs) /100 < 50 ).toFixed(1)
+    return filterEntries(obj, ([key,value]) =>  (value * nutritionDB[key].carbs) /100 < 50 )
 }
 
 function cartTotal(obj) {
