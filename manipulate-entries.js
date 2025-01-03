@@ -39,7 +39,7 @@ function cartTotal(obj) {
     return mapEntries(obj, ([key,value]) => {
         let NNobj = {}
         for (let keyy in nutritionDB[key]) {
-            NNobj[keyy] =  (value * nutritionDB[key][keyy])/100
+            NNobj[keyy] =  Math.round((value * nutritionDB[key][keyy])/100 * 1000) /1000
         }
         return [key , NNobj]
     }) 
