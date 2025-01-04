@@ -12,7 +12,6 @@ function mapEntries(obj, func) {
     for (let key in obj) {
        let [k,v] = func([key, obj[key]]) 
             Nobj[k] = v
-        
     }
     return Nobj
 }
