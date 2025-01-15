@@ -1,19 +1,15 @@
 function throttle(func, delai) {
     let wait = false
-    return (...arg) => {
-        if (wait) {
-            return
-        }
-        wait = true
-        setTimeout(() => {
+    return  (...arg) => {
+        if (!wait) {
             func(...arg)
-            wait = false
-
-        }, delai);
-
+            wait = true
+            setTimeout(() => {
+                wait = false
+            }, delai);
+        }
     }
 }
-
 
 function opThrottle(func, delai, option = {}) {
     let wait = false
@@ -35,9 +31,9 @@ function opThrottle(func, delai, option = {}) {
 
 
 
-// const myFunction = throttle((x) => { console.log(x) }, 2000)
+// const myFunction = throttle((x) => {console.log(x)}, 2000)
 
-
+ 
 
 // myFunction("hello2");
 
