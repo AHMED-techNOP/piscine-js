@@ -15,7 +15,6 @@ if (input) {
         }
        }
         s += " "
-
     }
     console.log(s)
 } else {
