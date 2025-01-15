@@ -6,15 +6,29 @@
     <title>Debounce Example</title>
 </head>
 <body>
-    <input type="text" placeholder="Type here">
+    <input type="text" >
     <div>
         <b>default:</b>
         <span id="default"></span>
     </div>
     <div>
-        <b>Debounce:</b>
+        <b>throttle:</b>
         <span id="debounce"></span>
     </div>
-    <script src="debounce.js"></script>
+    <script type="module" >
+        import {opThrottle} from "./throttle.js"
+
+
+        const inputText = document.querySelector("input")
+const debouncee = document.getElementById("debounce")
+// const def = document.getElementById("default")
+
+const logMessage = opThrottle((e) => {
+    debouncee.innerHTML = e.target.value
+}, 1000,{leading:true})
+
+inputText.addEventListener("input", logMessage)
+    </script>
+    
 </body>
 </html>

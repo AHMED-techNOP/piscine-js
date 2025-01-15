@@ -1,15 +1,20 @@
 function throttle(func, delai) {
     let wait = false
-    return  (...arg) => {
-        if (!wait) {
-            func(...arg)
-            wait = true
-            setTimeout(() => {
-                wait = false
-            }, delai);
+    return (...arg) => {
+        if (wait) {
+            return
         }
+        wait = true
+        setTimeout(() => {
+            func(...arg)
+            wait = false
+
+        }, delai);
+
     }
 }
+
+
 function opThrottle(func, delai, option = {}) {
     let wait = false
     return (...args) => {
@@ -19,11 +24,10 @@ function opThrottle(func, delai, option = {}) {
         wait = true
         if (option.leading) {
             func(...args)
+            option.leading = false
         }
         setTimeout(() => {
-            if (!option.leading) {
-                func(...args)
-            }
+            func(...args)
             wait = false
         }, delai);
     }
@@ -31,40 +35,40 @@ function opThrottle(func, delai, option = {}) {
 
 
 
-const myFunction = throttle((x) => {console.log(x)}, 2000)
+// const myFunction = throttle((x) => { console.log(x) }, 2000)
 
- 
 
-myFunction("hello2");
 
-myFunction("hello3");
+// myFunction("hello2");
 
-myFunction("hello4");
+// myFunction("hello3");
 
-myFunction("hello5");
+// myFunction("hello4");
 
-myFunction("hello2");
+// myFunction("hello5");
 
-myFunction("hello3");
+// myFunction("hello2");
 
-myFunction("hello4");
+// myFunction("hello3");
 
-myFunction("hello5");
+// myFunction("hello4");
 
-myFunction("hello2");
+// myFunction("hello5");
 
-myFunction("hello3");
+// myFunction("hello2");
 
-myFunction("hello4");
+// myFunction("hello3");
 
-myFunction("hello5");
+// myFunction("hello4");
 
-myFunction("hello2");
+// myFunction("hello5");
 
-myFunction("hello3");
+// myFunction("hello2");
 
-myFunction("hello4");
+// myFunction("hello3");
 
-myFunction("hello5");
+// myFunction("hello4");
+
+// myFunction("hello5");
 
 
