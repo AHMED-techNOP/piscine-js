@@ -25,20 +25,20 @@ function opDebounce(func, wait, leading) {
 }                          
 
 
-const inputText = document.querySelector("input")
-const debouncee = document.getElementById("debounce")
-const def = document.getElementById("default")
+// const inputText = document.querySelector("input")
+// const debouncee = document.getElementById("debounce")
+// const def = document.getElementById("default")
 
-const logMessage = opDebounce((e) => {
-    debouncee.textContent = e.target.value
-}, 1000, {leading : true})
+// const logMessage = opDebounce((e) => {
+//     debouncee.textContent = e.target.value
+// }, 1000, {leading : true})
 
-inputText.addEventListener("input", logMessage)
-// // setTimeout(() => opDebounce(logMessage()), 5000);
-//setTimeout(() => debounce(console.log("Finalfghfgj call") ), 3000);
+// inputText.addEventListener("input", logMessage)
+// // // setTimeout(() => opDebounce(logMessage()), 5000);
+// //setTimeout(() => debounce(console.log("Finalfghfgj call") ), 3000);
  
  
- let hh = opDebounce(console.log, 1000, { leading : true})
- hh("kuyf")
- hh("ujg")
- hh("kjgf")
+//  let hh = opDebounce(console.log, 1000, { leading : true})
+//  hh("kuyf")
+//  hh("ujg")
+//  hh("kjgf")

@@ -18,13 +18,7 @@ let input = process.argv[2]
         s += " "
 
     }
-    fs.writeFile('verydisco-forever.txt', s.trim(), (err) => {
-        if (err) {
-            console.error('There was an error writing the file:', err);
-        } else {
-            console.log('The result has been written to verydisco-forever.txt');
-        }
-    })
+    fs.writeFile('verydisco-forever.txt', s.trim(), () => {})
  } else {
     console.log("Please provide an input string.");
  }

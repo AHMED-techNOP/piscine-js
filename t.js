@@ -65,6 +65,38 @@ function isLastDayOfMonth(date) {
 }
 
 
+function countLeapYears(date) {
+    let x = date.getFullYear()
+    if (x< 4) return 0
+    return Math.floor(x/4) - Math.floor(x / 100) + Math.floor(x /400)
+}
+
+
+function invert(obj) {
+    let nobj = {}
+    for (let key in obj) {
+        if (Object.hasOwn(obj,key))
+        nobj[obj[key]] = key
+    }
+}
+
+function pick(obj,arr) {
+    if (typeof arr === "string") {
+        arr = [arr]
+    }
+    let nobj = {}
+    for (let key in obj) {
+        if (arr.includes(key) && Object.hasOwn(obj,key))
+        nobj[key] = obj[key]
+    }
+}
+
+
+function fusion(...obj) {
+    
+}
+
+
 
 
 console.log(addWeek(new Date('0001-01-02')));

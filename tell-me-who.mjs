@@ -1,30 +1,36 @@
-import fs from 'fs';
-import path from 'path';
+import {readdir} from 'fs/promises';
 
-let dirPath = process.argv[2] || '.';
+let dirPath = process.argv[2] || '.'
 
-fs.readdir(dirPath, (err, files) => {
-    if (err) {
-        console.error('Error reading the directory:', err);
-        return;
-    }
+let x = await readdir(dirPath)
+let y = x.map((ell) => { 
+    let f = ell.slice(0,-5)
+})
 
-    const guestFiles = files.filter(file => file.endsWith('.json'));
+// let dirPath = process.argv[2] || '.';
 
-    const guests = guestFiles.map((file) => {
-        const name = path.basename(file, '.json');
-        const [firstname, lastname] = name.split('_');
-        return { firstname, lastname }; 
-    });
+// fs.readdir(dirPath, (err, files) => {
+//     if (err) {
+//         console.error('Error reading the directory:', err);
+//         return;
+//     }
 
-    guests.sort((a, b) => {
-        if (a.lastname === b.lastname) {
-            return a.firstname.localeCompare(b.firstname);
-        }
-        return a.lastname.localeCompare(b.lastname);
-    });
+//     const guestFiles = files.filter(file => file.endsWith('.json'));
 
-    guests.forEach((guest, index) => {
-        console.log(`${index + 1}. ${guest.lastname} ${guest.firstname}`);
-    });
-});
+//     const guests = guestFiles.map((file) => {
+//         const name = path.basename(file, '.json');
+//         const [firstname, lastname] = name.split('_');
+//         return { firstname, lastname }; 
+//     });
+
+//     guests.sort((a, b) => {
+//         if (a.lastname === b.lastname) {
+//             return a.firstname.localeCompare(b.firstname);
+//         }
+//         return a.lastname.localeCompare(b.lastname);
+//     });
+
+//     guests.forEach((guest, index) => {
+//         console.log(`${index + 1}. ${guest.lastname} ${guest.firstname}`);
+//     });
+// });
