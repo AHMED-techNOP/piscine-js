@@ -10,7 +10,7 @@ function debounce(func, wait) {
 
 // console.log(debounce(console.log("jfh"), 2000));
 
-export function opDebounce(func, wait, leading) {
+function opDebounce(func, wait, leading) {
    let timout
    return (...args) => {
     if (leading) {

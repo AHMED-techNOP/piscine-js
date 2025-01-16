@@ -1,17 +1,19 @@
-function throttle(func, delai) {
+ function throttle(func, delai) {
     let wait = false
     return  (...arg) => {
-        if (!wait) {
+        if (wait) {
+            return
+        }
             func(...arg)
             wait = true
             setTimeout(() => {
                 wait = false
             }, delai);
-        }
+        
     }
 }
 
-function opThrottle(func, delai, option = {}) {
+export function opThrottle(func, delai, option = {}) {
     let wait = false
     return (...args) => {
         if (wait) {
