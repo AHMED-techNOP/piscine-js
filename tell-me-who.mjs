@@ -4,8 +4,17 @@ let dirPath = process.argv[2] || '.'
 
 let x = await readdir(dirPath)
 let y = x.map((ell) => { 
-    let f = ell.slice(0,-5)
+    ell = ell.slice(0,-5)
+    let f = ell.split("_")[0]
+    let last = ell.split("_")[1]
+    return f + " " + last
 })
+y.sort()
+let c = 1
+for (let i of y) {
+console.log(c++ + '. ' + i);
+
+}
 
 // let dirPath = process.argv[2] || '.';
 
