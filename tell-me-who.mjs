@@ -7,7 +7,7 @@ let y = x.map((ell) => {
     ell = ell.slice(0,-5)
     let f = ell.split("_")[0]
     let last = ell.split("_")[1]
-    return f + " " + last
+    return last + " " + f
 })
 y.sort()
 let c = 1
