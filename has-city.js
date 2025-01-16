@@ -7,5 +7,5 @@ function hasCity(country, arr) {
         }
     }
 }
-const x = hasCity("jeemi",["jemi","zebi"])
+const x = hasCity("jeemi",["jemi","sa7bi"])
 console.log(x("jemi"));
