@@ -6,7 +6,7 @@ if (file) {
     let input = await readFile(file, 'utf8')
 
         let words = input.split(' ');
-        let restoredText = '';
+        let restoredText = ''
         for (let word of words) {
             let mid = Math.floor(word.length / 2);
             let firstHalf = word.slice(mid);

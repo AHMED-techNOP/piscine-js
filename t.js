@@ -119,6 +119,41 @@ function fusion(obj1, obj2) {
 
 }
 
+
+function build() {
+    let c = 1
+    setInterval(() => {
+        
+        let x = document.createElement('div')
+        x.id = `brick-${c++}`
+        if (c%3 === 2) {
+            x.dataset.foundation = 'true'
+        }
+        document.body.appendChild(x)
+    },100)
+
+}
+function repair(...ids) {
+    for (let i of ids) {
+        let x = document.getElementById(i)
+        if (x.dataset.foundation === 'true') {
+            x.dataset.repaired = "in progress"
+        } else {
+            x.dataset.repaired = "true"
+        }
+    }
+}
+function destroy() {
+
+    let x = Array.from(document.getElementsByTagName('div'))
+    if (x.length > 0) {
+        x[x.length-1].remove()
+    }
+    
+}
+
+
+
 console.log(fusion({ a: "hello", b: [] }, { a: 4 })); // -> { a: 4, b: [] }
 
 

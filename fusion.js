@@ -1,6 +1,3 @@
-
-
-
 function fusion(obj1, obj2) {
     let nobj = {}
     for (let key in obj1) {
@@ -19,13 +16,8 @@ function fusion(obj1, obj2) {
         } else {
             nobj[key] = nobj[key].concat(obj2[key])
         }
-        
-
-
     }
-
     return nobj
-
 }
 
 
