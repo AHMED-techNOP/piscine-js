@@ -12,8 +12,7 @@
         
     }
 }
-
-export function opThrottle(func, delai, option = {}) {
+function opThrottle(func, delai, option = {}) {
     let wait = false
     return (...args) => {
         if (wait) {
